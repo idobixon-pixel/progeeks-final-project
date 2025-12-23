@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0fafa;
+}
+
+#links {
+    background-color: rgb(18, 155, 155);
+    font-size: 40px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+#main,
+#homeMain {
+    font-size: 32px;
+    margin-top: 40px;
+    padding: 20px;
+}
+
+#homeMain {
+    font-size: 27px;
+}
+
+#copyRight {
+    background-color: rgb(18, 155, 155);
+    font-size: 22px;
+    padding: 10px;
+    text-align: center;
+    color: white;
+
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+}
+
+#links, #copyRight {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#classroom {
+    width: 2556px;
+    height: 1090px;
+    border: 2px solid black;
+    position: relative;
+    background-color: #6b4205;
+}
+
+#teacher {
+    position: absolute;
+    top: 1  px;
+    left: 1200px;
+    width: 200px;
+}
+
+@keyframes move1 {
+    0% {
+        transform: translate(0, 0);
+    }
+    100% {
+        transform: translate(-100px, 0);
+    }
+}
+
+.moveLeft {
+    animation: move1 0.5s;
+}
+
+@keyframes move2 {
+    0% {
+        transform: translate(0, 0);
+    }
+    100% {
+        transform: translate(100px, 0);
+    }
+}
+
+.moveRight {
+    animation: move2 0.5s;
+}
+
+@keyframes move3 {
+    0% {
+        transform: translate(0, 0);
+    }
+    100% {
+        transform: translate(0, -100px);
+    }
+}
+
+.moveUp {
+    animation: move3 0.5s;
+}
+
+@keyframes move4 {
+    0% {
+        transform: translate(0, 0);
+    }
+    100% {
+        transform: translate(0, 100px);
+    }
+}
+
+.moveDown {
+    animation: move4 0.5s;
+}
+
+#player {
+    position: absolute;
+    bottom: 20px;
+    left: 1200px;
+    width: 240px;
+}
+
+
+#door {
+    position: absolute;
+    top: 0;
+    width: 15%;
+    height: 20px;
+    background: brown;
+}
+
+#backGround {
+    background-color: rgb(66, 44, 2);
+}
+
+.h1 {
+    font-size: 20px;
+}
